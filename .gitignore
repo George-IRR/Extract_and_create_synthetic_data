@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+/backgrounds
+/dataset
+/rawObj
+/threshold_config.json
+/polished_objects
